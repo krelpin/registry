@@ -1,0 +1,8 @@
+[package]
+name = "krelpin-toml"
+repository = "https://github.com/krelpin/krelpin-toml.git"
+
+[[versions]]
+version = "0.1.0"
+git = "https://github.com/krelpin/krelpin-toml.git"
+branch = "main"
